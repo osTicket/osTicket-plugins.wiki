@@ -1,1 +1,1 @@
-Welcome to the osTicket-plugins wiki! By: MOHAMMED ISRAIL
+Welcome to the osTicket-plugins wiki!
